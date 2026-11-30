@@ -1,36 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <jobs>
   <job>
-    <id>associate-external-resource-management-snowflake</id>
-    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/11/associate-external-resource-management.html]]></link>
-    <name><![CDATA[Associate, External Resource Management]]></name>
-    <region><![CDATA[Remote]]></region>
-    <company><![CDATA[Snowflake]]></company>
-    <pubdate>2026-11-27</pubdate>
-    <expire>2026-12-27</expire>
-    <description><![CDATA[Snowflake is hiring a Associate, External Resource Management &#8212; a remote role (location listed as US Only). The advertised pay is $75,000&#8211;$98,700. This opening is listed via Remote OK and was posted on 27 November 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
-  </job>
-  <job>
-    <id>district-manager-majors-financial-services-snowflake</id>
-    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/11/district-manager-majors-financial.html]]></link>
-    <name><![CDATA[District Manager, Majors Financial Services]]></name>
-    <region><![CDATA[Remote]]></region>
-    <company><![CDATA[Snowflake]]></company>
-    <pubdate>2026-11-26</pubdate>
-    <expire>2026-12-26</expire>
-    <description><![CDATA[Snowflake is hiring a District Manager, Majors Financial Services &#8212; a remote role (location listed as US Only). The advertised pay is $190,000&#8211;$249,375. This opening is listed via Remote OK and was posted on 26 November 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
-  </job>
-  <job>
-    <id>digital-content-program-manager-google-fiber</id>
-    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/11/digital-content-program-manager-at.html]]></link>
-    <name><![CDATA[Digital Content Program Manager]]></name>
-    <region><![CDATA[United States]]></region>
-    <company><![CDATA[Google Fiber]]></company>
-    <pubdate>2026-11-25</pubdate>
-    <expire>2026-12-25</expire>
-    <description><![CDATA[Google Fiber is hiring a Digital Content Program Manager &#8212; a remote role open to applicants in United States. The advertised pay is $100,100&#8211;$161,500. This opening is listed via Remote First Jobs and was posted on 25 November 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
-  </job>
-  <job>
     <id>reporting-specialist-bosch</id>
     <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/11/reporting-specialist-at-bosch-romania.html]]></link>
     <name><![CDATA[Reporting Specialist]]></name>
@@ -62,5 +32,40 @@
     <salary><![CDATA[USD 100800 - 123200 per year]]></salary>
     <jobtype>full-time</jobtype>
     <description><![CDATA[syncreon is hiring a Remote Progress Software Developer (Perris, CA, US, 92570) &#8212; a remote role open to applicants in United States. The advertised pay is $100,800&#8211;$123,200 / year. This opening is listed via Himalayas and was posted on 29 November 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
+  </job>
+  <job>
+    <id>creative-marketing-specialist-m-w-d-themen-testing-neuer-live-formate-dreamlight-labs</id>
+    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/11/creative-marketing-specialist-mwd.html]]></link>
+    <name><![CDATA[Creative Marketing Specialist (m/w/d) | Themen-Testing neuer Live-Formate]]></name>
+    <region><![CDATA[Germany]]></region>
+    <company><![CDATA[Dreamlight Labs]]></company>
+    <pubdate>2026-11-30</pubdate>
+    <expire>2026-12-30</expire>
+    <jobtype>full-time</jobtype>
+    <description><![CDATA[Dreamlight Labs is hiring a Creative Marketing Specialist (m/w/d) | Themen-Testing neuer Live-Formate &#8212; a remote role open to applicants in Germany. The advertised pay is EUR $45,000&#8211;$50,000 / year. This opening is listed via Himalayas and was posted on 30 November 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
+  </job>
+  <job>
+    <id>central-selling-specialist-flooring-est-lowe-s</id>
+    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/11/central-selling-specialist-flooring-est.html]]></link>
+    <name><![CDATA[Central Selling Specialist - Flooring EST]]></name>
+    <region><![CDATA[United States]]></region>
+    <company><![CDATA[Lowe's]]></company>
+    <pubdate>2026-11-30</pubdate>
+    <expire>2026-12-30</expire>
+    <salary><![CDATA[USD 16.42 - 27.42 per hour]]></salary>
+    <jobtype>full-time</jobtype>
+    <description><![CDATA[Lowe's is hiring a Central Selling Specialist - Flooring EST &#8212; a remote role open to applicants in United States. The advertised pay is $16.42&#8211;$27.42 / hour. This opening is listed via Himalayas and was posted on 30 November 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
+  </job>
+  <job>
+    <id>principal-software-engineer-rust-streaming-insights-rtx</id>
+    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/11/principal-software-engineer.html]]></link>
+    <name><![CDATA[Principal Software Engineer - Rust/Streaming Insights]]></name>
+    <region><![CDATA[United States]]></region>
+    <company><![CDATA[RTX]]></company>
+    <pubdate>2026-11-30</pubdate>
+    <expire>2026-12-30</expire>
+    <salary><![CDATA[USD 107500 - 204500 per year]]></salary>
+    <jobtype>full-time</jobtype>
+    <description><![CDATA[RTX is hiring a Principal Software Engineer - Rust/Streaming Insights &#8212; a remote role open to applicants in United States. The advertised pay is $107,500&#8211;$204,500 / year. This opening is listed via Himalayas and was posted on 30 November 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
   </job>
 </jobs>
