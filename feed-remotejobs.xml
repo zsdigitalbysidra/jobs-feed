@@ -1,37 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <jobs>
   <job>
-    <id>backend-engineer-data-infrastructure-spotify</id>
-    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/backend-engineer-data-infrastructure-at.html]]></link>
-    <name><![CDATA[Backend Engineer - Data Infrastructure]]></name>
-    <region><![CDATA[United States]]></region>
-    <company><![CDATA[Spotify]]></company>
-    <pubdate>2026-12-03</pubdate>
-    <expire>2027-01-02</expire>
-    <jobtype>full-time</jobtype>
-    <description><![CDATA[Spotify is hiring a Backend Engineer - Data Infrastructure &#8212; a remote role open to applicants in United States. The advertised pay is $132,948&#8211;$189,927. This opening is listed via Jobicy and was posted on 3 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
-  </job>
-  <job>
-    <id>machine-learning-engineer-4-twilio</id>
-    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/machine-learning-engineer-4-at-twilio.html]]></link>
-    <name><![CDATA[Machine Learning Engineer 4]]></name>
-    <region><![CDATA[United States]]></region>
-    <company><![CDATA[Twilio]]></company>
-    <pubdate>2026-12-02</pubdate>
-    <expire>2027-01-01</expire>
-    <description><![CDATA[Twilio is hiring a Machine Learning Engineer 4 &#8212; a remote role open to applicants in United States. The advertised pay is $211,920&#8211;$264,900. This opening is listed via Remote First Jobs and was posted on 2 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
-  </job>
-  <job>
-    <id>remote-language-arts-teacher-intellipro</id>
-    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/remote-language-arts-teacher-at.html]]></link>
-    <name><![CDATA[Remote Language Arts Teacher]]></name>
-    <region><![CDATA[Canada]]></region>
-    <company><![CDATA[IntelliPro]]></company>
-    <pubdate>2026-12-02</pubdate>
-    <expire>2027-01-01</expire>
-    <description><![CDATA[IntelliPro is hiring a Remote Language Arts Teacher &#8212; a remote role open to applicants in Canada. The advertised pay is $42,050. This opening is listed via Remote First Jobs and was posted on 2 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
-  </job>
-  <job>
     <id>ai-software-engineer-m-f-d-pplwise</id>
     <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/ai-software-engineer-mfd-at-pplwise.html]]></link>
     <name><![CDATA[AI Software Engineer (m/f/d)]]></name>
@@ -61,5 +30,37 @@
     <pubdate>2026-12-03</pubdate>
     <expire>2027-01-02</expire>
     <description><![CDATA[HubSpot is hiring a Principal Machine Learning Engineer &#8212; a remote role open to applicants in United States. The advertised pay is $285,800&#8211;$457,300. This opening is listed via Remote First Jobs and was posted on 3 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
+  </job>
+  <job>
+    <id>research-engineer-distributed-training-prime-intellect</id>
+    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/research-engineer-distributed-training.html]]></link>
+    <name><![CDATA[Research Engineer - Distributed Training]]></name>
+    <region><![CDATA[United States]]></region>
+    <company><![CDATA[Prime Intellect]]></company>
+    <pubdate>2026-12-05</pubdate>
+    <expire>2027-01-04</expire>
+    <jobtype>full-time</jobtype>
+    <description><![CDATA[Prime Intellect is hiring a Research Engineer - Distributed Training &#8212; a remote role open to applicants in United States. The advertised pay is $150,000&#8211;$350,000. This opening is listed via Jobicy and was posted on 5 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
+  </job>
+  <job>
+    <id>manager-data-science-marketplace-intelligence-forecasting-inference-airbnb</id>
+    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/manager-data-science-marketplace.html]]></link>
+    <name><![CDATA[Manager, Data Science - Marketplace Intelligence & Forecasting (Inference)]]></name>
+    <region><![CDATA[United States]]></region>
+    <company><![CDATA[Airbnb]]></company>
+    <pubdate>2026-12-04</pubdate>
+    <expire>2027-01-03</expire>
+    <description><![CDATA[Airbnb is hiring a Manager, Data Science - Marketplace Intelligence & Forecasting (Inference) &#8212; a remote role open to applicants in United States. The advertised pay is $200,000&#8211;$242,000. This opening is listed via Remote First Jobs and was posted on 4 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
+  </job>
+  <job>
+    <id>denver-client-relationship-consultant-remote-discovery-sales-scale-sales-teams</id>
+    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/denver-client-relationship-consultant.html]]></link>
+    <name><![CDATA[Denver Client Relationship Consultant &#8212; Remote Discovery Sales]]></name>
+    <region><![CDATA[United States]]></region>
+    <company><![CDATA[Scale Sales Teams]]></company>
+    <pubdate>2026-12-06</pubdate>
+    <expire>2027-01-05</expire>
+    <jobtype>full-time</jobtype>
+    <description><![CDATA[Scale Sales Teams is hiring a Denver Client Relationship Consultant &#8212; Remote Discovery Sales &#8212; a remote role open to applicants in United States. The advertised pay is $2,326&#8211;$3,326. This opening is listed via Himalayas and was posted on 6 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
   </job>
 </jobs>
