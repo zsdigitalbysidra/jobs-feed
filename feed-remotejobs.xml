@@ -1,37 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <jobs>
   <job>
-    <id>staff-backend-engineer-performance-enablement-gitlab</id>
-    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/staff-backend-engineer-performance.html]]></link>
-    <name><![CDATA[Staff Backend Engineer, Performance Enablement]]></name>
-    <region><![CDATA[Poland]]></region>
-    <company><![CDATA[GitLab]]></company>
-    <pubdate>2026-12-14</pubdate>
-    <expire>2027-01-13</expire>
-    <jobtype>full-time</jobtype>
-    <description><![CDATA[GitLab is hiring a Staff Backend Engineer, Performance Enablement &#8212; a remote role open to applicants in Poland. The advertised pay is PLN $328,000&#8211;$492,000. This opening is listed via Jobicy and was posted on 14 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
-  </job>
-  <job>
-    <id>data-scientist-causal-inference-offerings-lyft</id>
-    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/data-scientist-causal-inference.html]]></link>
-    <name><![CDATA[Data Scientist, Causal Inference - Offerings]]></name>
-    <region><![CDATA[Canada]]></region>
-    <company><![CDATA[Lyft]]></company>
-    <pubdate>2026-12-12</pubdate>
-    <expire>2027-01-11</expire>
-    <description><![CDATA[Lyft is hiring a Data Scientist, Causal Inference - Offerings &#8212; a remote role open to applicants in Canada. The advertised pay is $94,258. This opening is listed via Remote First Jobs and was posted on 12 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
-  </job>
-  <job>
-    <id>analytics-lead-rider-lyft</id>
-    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/analytics-lead-rider-at-lyft-canada.html]]></link>
-    <name><![CDATA[Analytics Lead, Rider]]></name>
-    <region><![CDATA[Canada]]></region>
-    <company><![CDATA[Lyft]]></company>
-    <pubdate>2026-12-11</pubdate>
-    <expire>2027-01-10</expire>
-    <description><![CDATA[Lyft is hiring a Analytics Lead, Rider &#8212; a remote role open to applicants in Canada. The advertised pay is $89,021. This opening is listed via Remote First Jobs and was posted on 11 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
-  </job>
-  <job>
     <id>staff-data-scientist-marketplace-intelligence-and-forecasting-airbnb</id>
     <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/staff-data-scientist-marketplace.html]]></link>
     <name><![CDATA[Staff Data Scientist, Marketplace Intelligence and Forecasting]]></name>
@@ -60,5 +29,37 @@
     <pubdate>2026-12-14</pubdate>
     <expire>2027-01-13</expire>
     <description><![CDATA[Accenture Federal Services is hiring a Content Operations Developer &#8212; a remote role open to applicants in United States. The advertised pay is $69,000&#8211;$139,400. This opening is listed via Remote First Jobs and was posted on 14 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
+  </job>
+  <job>
+    <id>senior-software-engineer-agent-infrastructure-nvidia</id>
+    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/senior-software-engineer-agent.html]]></link>
+    <name><![CDATA[Senior Software Engineer, Agent Infrastructure]]></name>
+    <region><![CDATA[United States]]></region>
+    <company><![CDATA[NVIDIA]]></company>
+    <pubdate>2026-12-18</pubdate>
+    <expire>2027-01-17</expire>
+    <salary><![CDATA[USD 187500 - 442000 per year]]></salary>
+    <jobtype>full-time</jobtype>
+    <description><![CDATA[NVIDIA is hiring a Senior Software Engineer, Agent Infrastructure &#8212; a remote role open to applicants in United States. The advertised pay is $187,500&#8211;$442,000 / year. This opening is listed via Himalayas and was posted on 18 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
+  </job>
+  <job>
+    <id>senior-enterprise-customer-success-manager-datadog</id>
+    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/senior-enterprise-customer-success.html]]></link>
+    <name><![CDATA[Senior Enterprise Customer Success Manager]]></name>
+    <region><![CDATA[United States]]></region>
+    <company><![CDATA[Datadog]]></company>
+    <pubdate>2026-12-16</pubdate>
+    <expire>2027-01-15</expire>
+    <description><![CDATA[Datadog is hiring a Senior Enterprise Customer Success Manager &#8212; a remote role open to applicants in United States. The advertised pay is $110,000&#8211;$130,000. This opening is listed via Remote First Jobs and was posted on 16 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
+  </job>
+  <job>
+    <id>customer-success-manager-scaled-payments-versapay</id>
+    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/customer-success-manager-scaled.html]]></link>
+    <name><![CDATA[Customer Success Manager, Scaled (Payments)]]></name>
+    <region><![CDATA[Canada]]></region>
+    <company><![CDATA[Versapay]]></company>
+    <pubdate>2026-12-16</pubdate>
+    <expire>2027-01-15</expire>
+    <description><![CDATA[Versapay is hiring a Customer Success Manager, Scaled (Payments) &#8212; a remote role open to applicants in Canada. The advertised pay is $65,903&#8211;$79,777. This opening is listed via Remote First Jobs and was posted on 16 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
   </job>
 </jobs>
