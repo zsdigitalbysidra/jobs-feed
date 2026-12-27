@@ -1,26 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <jobs>
   <job>
-    <id>mid-market-account-executive-cee-datadog</id>
-    <link><![CDATA[https://jobsabroaddaily.blogspot.com/2026/12/mid-market-account-executive-cee-at.html]]></link>
-    <name><![CDATA[Mid-Market Account Executive (CEE)]]></name>
-    <region><![CDATA[Amsterdam, Netherlands]]></region>
-    <company><![CDATA[Datadog]]></company>
-    <pubdate>2026-12-24</pubdate>
-    <expire>2027-01-23</expire>
-    <description><![CDATA[Datadog is hiring a Mid-Market Account Executive (CEE) in Amsterdam. This opening is listed via Arbeitnow and was posted on 24 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
-  </job>
-  <job>
-    <id>strategic-account-executive-twilio</id>
-    <link><![CDATA[https://jobsabroaddaily.blogspot.com/2026/12/strategic-account-executive-at-twilio_01383884347.html]]></link>
-    <name><![CDATA[Strategic Account Executive]]></name>
-    <region><![CDATA[Remote]]></region>
-    <company><![CDATA[Twilio]]></company>
-    <pubdate>2026-12-24</pubdate>
-    <expire>2027-01-23</expire>
-    <description><![CDATA[Twilio is hiring a Strategic Account Executive. This opening is listed via Arbeitnow and was posted on 24 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
-  </job>
-  <job>
     <id>head-of-growth-and-partnerships-intelance</id>
     <link><![CDATA[https://jobsabroaddaily.blogspot.com/2026/12/head-of-growth-and-partnerships-at.html]]></link>
     <name><![CDATA[Head of growth and partnerships]]></name>
@@ -39,5 +19,25 @@
     <pubdate>2026-12-26</pubdate>
     <expire>2027-01-25</expire>
     <description><![CDATA[Intelance is hiring a Head of consulting in London. This opening is listed via Arbeitnow and was posted on 26 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
+  </job>
+  <job>
+    <id>mid-market-account-executive-nordics-datadog</id>
+    <link><![CDATA[https://jobsabroaddaily.blogspot.com/2026/12/mid-market-account-executive-nordics-at.html]]></link>
+    <name><![CDATA[Mid-Market Account Executive - Nordics]]></name>
+    <region><![CDATA[Amsterdam, Netherlands]]></region>
+    <company><![CDATA[Datadog]]></company>
+    <pubdate>2026-12-26</pubdate>
+    <expire>2027-01-25</expire>
+    <description><![CDATA[Datadog is hiring a Mid-Market Account Executive - Nordics in Amsterdam. This opening is listed via Arbeitnow and was posted on 26 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
+  </job>
+  <job>
+    <id>specialist-solutions-architect-fraud-risk-stripe</id>
+    <link><![CDATA[https://jobsabroaddaily.blogspot.com/2026/12/specialist-solutions-architect-fraud.html]]></link>
+    <name><![CDATA[Specialist Solutions Architect, Fraud & Risk]]></name>
+    <region><![CDATA[London, UK]]></region>
+    <company><![CDATA[stripe]]></company>
+    <pubdate>2026-12-26</pubdate>
+    <expire>2027-01-25</expire>
+    <description><![CDATA[stripe is hiring a Specialist Solutions Architect, Fraud & Risk in London. This opening is listed via Arbeitnow and was posted on 26 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
   </job>
 </jobs>
