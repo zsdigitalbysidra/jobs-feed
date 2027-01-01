@@ -1,39 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <jobs>
   <job>
-    <id>staff-developer-authentication-enablement-1password</id>
-    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/staff-developer-authentication.html]]></link>
-    <name><![CDATA[Staff Developer, Authentication Enablement]]></name>
-    <region><![CDATA[Remote]]></region>
-    <company><![CDATA[1Password]]></company>
-    <pubdate>2026-12-30</pubdate>
-    <expire>2027-01-29</expire>
-    <jobtype>full-time</jobtype>
-    <description><![CDATA[1Password is hiring a Staff Developer, Authentication Enablement &#8212; a remote role (location listed as Canada,  USA). The advertised pay is $192,000&#8211;$278,000. This opening is listed via Jobicy and was posted on 30 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
-  </job>
-  <job>
-    <id>sr-technical-marketing-manager-alliances-competitive-strategy-obsidian-security</id>
-    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/sr-technical-marketing-manager.html]]></link>
-    <name><![CDATA[Sr Technical Marketing Manager - Alliances & Competitive Strategy]]></name>
-    <region><![CDATA[United States]]></region>
-    <company><![CDATA[Obsidian Security]]></company>
-    <pubdate>2026-12-30</pubdate>
-    <expire>2027-01-29</expire>
-    <jobtype>full-time</jobtype>
-    <description><![CDATA[Obsidian Security is hiring a Sr Technical Marketing Manager - Alliances & Competitive Strategy &#8212; a remote role open to applicants in United States. The advertised pay is $195,000&#8211;$212,000. This opening is listed via Jobicy and was posted on 30 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
-  </job>
-  <job>
-    <id>software-engineer-modeling-and-simulation-kairos-power</id>
-    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/software-engineer-modeling-and.html]]></link>
-    <name><![CDATA[Software Engineer, Modeling and Simulation]]></name>
-    <region><![CDATA[United States]]></region>
-    <company><![CDATA[Kairos Power]]></company>
-    <pubdate>2026-12-30</pubdate>
-    <expire>2027-01-29</expire>
-    <jobtype>full-time</jobtype>
-    <description><![CDATA[Kairos Power is hiring a Software Engineer, Modeling and Simulation &#8212; a remote role open to applicants in United States. The advertised pay is $106,322&#8211;$125,085. This opening is listed via Jobicy and was posted on 30 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
-  </job>
-  <job>
     <id>engineering-manager-architecture-engineering-async-gitlab</id>
     <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/engineering-manager-architecture.html]]></link>
     <name><![CDATA[Engineering Manager, Architecture Engineering: Async]]></name>
@@ -63,5 +30,35 @@
     <pubdate>2026-12-29</pubdate>
     <expire>2027-01-28</expire>
     <description><![CDATA[IntellaTriage is hiring a Remote Hospice Triage RN PT 4:30p-11p + rotating Sat & Sun 7:30a-4p CST &#8212; a remote role open to applicants in United States. The advertised pay is $52,000. This opening is listed via Remote First Jobs and was posted on 29 December 2026. Full role details and the application form are on the employer&#x27;s official posting &#8212; apply only there; never pay anyone for a job.]]></description>
+  </job>
+  <job>
+    <id>analytics-manager-lyft</id>
+    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/analytics-manager-at-lyft-united-states.html]]></link>
+    <name><![CDATA[Analytics Manager]]></name>
+    <region><![CDATA[United States]]></region>
+    <company><![CDATA[Lyft]]></company>
+    <pubdate>2026-12-31</pubdate>
+    <expire>2027-01-30</expire>
+    <description><![CDATA[Lyft is hiring a Analytics Manager &#8212; a remote role open to applicants in United States. The advertised pay is $138,000&#8211;$203,000. This opening is listed via Remote First Jobs and was posted on 31 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
+  </job>
+  <job>
+    <id>data-scientist-lyft</id>
+    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/data-scientist-at-lyft-united-states.html]]></link>
+    <name><![CDATA[Data Scientist]]></name>
+    <region><![CDATA[United States]]></region>
+    <company><![CDATA[Lyft]]></company>
+    <pubdate>2026-12-31</pubdate>
+    <expire>2027-01-30</expire>
+    <description><![CDATA[Lyft is hiring a Data Scientist &#8212; a remote role open to applicants in United States. The advertised pay is $130,000&#8211;$172,000. This opening is listed via Remote First Jobs and was posted on 31 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
+  </job>
+  <job>
+    <id>analytics-lead-lyft</id>
+    <link><![CDATA[https://remotejobsdailyhq.blogspot.com/2026/12/analytics-lead-at-lyft-united-states.html]]></link>
+    <name><![CDATA[Analytics Lead]]></name>
+    <region><![CDATA[United States]]></region>
+    <company><![CDATA[Lyft]]></company>
+    <pubdate>2026-12-31</pubdate>
+    <expire>2027-01-30</expire>
+    <description><![CDATA[Lyft is hiring a Analytics Lead &#8212; a remote role open to applicants in United States. The advertised pay is $118,000&#8211;$149,000. This opening is listed via Remote First Jobs and was posted on 31 December 2026. Full role details and the application form are on the employer's official posting &#8212; apply only there; never pay anyone for a job.]]></description>
   </job>
 </jobs>
